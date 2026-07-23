@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>행정정보 통합관리 기본법 | 조항 검색·열람</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="seal-watermark" aria-hidden="true">
+  <svg viewBox="0 0 200 200" width="100%" height="100%">
+    <circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="4"/>
+    <circle cx="100" cy="100" r="78" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <text x="100" y="92" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">法</text>
+    <text x="100" y="128" text-anchor="middle" font-size="13" fill="currentColor" letter-spacing="2">가상법령</text>
+  </svg>
+</div>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="law-number">법률 제99999호</div>
+    <h1>행정정보 통합관리 기본법</h1>
+    <p class="subtitle">가상자료 · 실습용 조항 검색·열람 서비스</p>
+    <div class="meta-row">
+      <span>시행 2026. 7. 1.</span>
+      <span class="divider">|</span>
+      <span>공포 2026. 6. 1.</span>
+      <span class="divider">|</span>
+      <span>전체 15개 조문</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="search-section" aria-label="조항 검색">
+    <div class="search-box">
+      <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+        <path d="M20 20L16.5 16.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="조 번호, 제목, 본문 키워드로 검색 (예: 공동활용, 과태료, 제8조)"
+        autocomplete="off"
+        aria-label="조항 검색어 입력"
+      >
+      <button id="clearBtn" class="clear-btn" aria-label="검색어 지우기" hidden>&times;</button>
+    </div>
+    <div class="result-bar">
+      <span id="resultCount" class="result-count">결과 15건</span>
+      <span id="searchingFor" class="searching-for" hidden></span>
+    </div>
+  </section>
+
+  <section id="cardGrid" class="card-grid" aria-live="polite">
+    <!-- 카드가 JS로 렌더링됩니다 -->
+  </section>
+
+  <p id="emptyState" class="empty-state" hidden>
+    검색 결과가 없습니다. 다른 키워드로 다시 시도해 보세요.
+  </p>
+</main>
+
+<footer class="site-footer">
+  <p>본 페이지의 법령 내용은 실습을 위해 작성된 가상의 자료이며 실제 법령과 무관합니다.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
